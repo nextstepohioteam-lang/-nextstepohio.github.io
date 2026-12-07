@@ -4,8 +4,9 @@
 const SITE = {
   name: "Next Step Ohio",
   tagline: "Jobs, internships and volunteer spots for Ohio teens — all in one place.",
-  // Paste your Google Form link here (see SETUP-GUIDE.md, Step 4)
-  employerFormUrl: "https://forms.gle/REPLACE-WITH-YOUR-FORM-LINK",
+  // Right now this opens an email to the project inbox. When you make your
+  // Google Form (SETUP-GUIDE.md, Step 4), replace this whole link with the form link.
+  employerFormUrl: "mailto:nextstepohio.team@gmail.com?subject=New%20opportunity%20for%20Next%20Step%20Ohio&body=Hi%20Next%20Step%20Ohio%20team%2C%0A%0AWe%27d%20like%20to%20post%20an%20opportunity%20for%20high%20school%20students.%0A%0AOrganization%20name%3A%0AYour%20name%20and%20role%3A%0APhone%20number%3A%0AOrganization%20website%3A%0AType%20%28job%20/%20internship%20/%20volunteer%29%3A%0APosition%20title%3A%0AWhat%20will%20the%20teen%20do%3F%20%282-3%20sentences%29%3A%0ACity%3A%0AMinimum%20age%3A%0APay%20%28or%20%22unpaid%22%29%3A%0ASchedule%20/%20hours%3A%0ADeadline%20%28if%20any%29%3A%0AHow%20should%20teens%20apply%3F%20%28link%2C%20email%20or%20instructions%29%3A%0A%0AWe%20confirm%20this%20is%20a%20real%20opportunity%2C%20teens%20will%20never%20be%20asked%20to%20pay%20anything%2C%20we%20follow%20Ohio%27s%20rules%20for%20workers%20under%2018%2C%20and%20interviews%20and%20work%20happen%20at%20our%20location%20or%20a%20public%20place.%0A%0AThank%20you%21",
   // An email people can reach you at (use a project email, not your personal one)
   contactEmail: "nextstepohio.team@gmail.com",
   lastUpdated: "December 2026"
